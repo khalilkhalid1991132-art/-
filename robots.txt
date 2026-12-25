@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khalilkhalid1991132-art.github.io/-/sitemap.xml
