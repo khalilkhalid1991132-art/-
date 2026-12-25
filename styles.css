@@ -316,8 +316,8 @@ html[lang="en"] .hero-en-name {
 }
 
 .social-link-icon {
-  width: 1.4rem;
-  height: 1.4rem;
+  width: 1.55rem;
+  height: 1.55rem;
   flex: none;
   color: var(--bronze);
 }
@@ -365,8 +365,8 @@ html[lang="en"] .hero-en-name {
 }
 
 .social-link--panel .social-link-icon {
-  width: 1.7rem;
-  height: 1.7rem;
+  width: 1.9rem;
+  height: 1.9rem;
 }
 
 .social-link--panel .social-link-name {
@@ -714,8 +714,8 @@ html[lang="en"] .section-head h2 {
 }
 
 .footer-social-icon {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: 1.15rem;
+  height: 1.15rem;
   flex: none;
   color: var(--gold-soft);
 }
