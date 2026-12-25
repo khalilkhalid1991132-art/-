@@ -294,6 +294,93 @@ html[lang="en"] .hero-en-name {
   font-size: 1.08rem;
 }
 
+.hero-actions {
+  margin-top: 1.85rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-block: 0.72rem;
+  padding-inline: 0.9rem 1.15rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-link:hover {
+  border-color: var(--gold);
+  background: var(--ivory);
+}
+
+.social-link-icon {
+  width: 1.55rem;
+  height: 1.55rem;
+  flex: none;
+  color: var(--bronze);
+}
+
+.social-link-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  line-height: 1.25;
+}
+
+.social-link-name {
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.social-link-handle {
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+}
+
+.contact {
+  padding: 4.4rem 0 4.8rem;
+  background: var(--ivory);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.72fr);
+  gap: 2.2rem;
+  align-items: center;
+}
+
+.contact .section-head {
+  margin-bottom: 0;
+}
+
+.social-link--panel {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 1.25rem 1.35rem;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.social-link--panel .social-link-icon {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.social-link--panel .social-link-name {
+  font-family: Amiri, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+html[lang="en"] .social-link--panel .social-link-name {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.55rem;
+}
+
 .about {
   padding: 4.6rem 0 1.2rem;
 }
@@ -614,6 +701,30 @@ html[lang="en"] .section-head h2 {
   font-size: 0.9rem;
 }
 
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ivory-deep);
+  font-size: 0.9rem;
+}
+
+.footer-social:hover {
+  color: var(--gold-soft);
+}
+
+.footer-social-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+  color: var(--gold-soft);
+}
+
+.footer-social-handle {
+  color: var(--gold-soft);
+  letter-spacing: 0.02em;
+}
+
 .site-footer .lang-switch {
   color: var(--ivory-deep);
 }
@@ -631,8 +742,13 @@ html[lang="en"] .section-head h2 {
   .facts-grid,
   .sector-grid,
   .about-grid,
-  .skill-list {
+  .skill-list,
+  .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .contact .section-head {
+    margin-bottom: 0.4rem;
   }
 
   .gallery-grid {
@@ -699,7 +815,8 @@ html[lang="en"] .section-head h2 {
 
   .about,
   .skills,
-  .vision {
+  .vision,
+  .contact {
     padding-top: 3rem;
     padding-bottom: 3rem;
   }
@@ -728,7 +845,8 @@ html[lang="en"] .section-head h2 {
     scroll-behavior: auto;
   }
 
-  .sector-card {
+  .sector-card,
+  .social-link {
     transition: none;
   }
 }
